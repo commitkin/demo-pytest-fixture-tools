@@ -1,0 +1,121 @@
+Linux amd64 image ghcr.io/astral-sh/uv:python3.14-bookworm-slim@sha256:e1869b1ddae289d6aa3c76649d0b663c11cb3215371146bf7dce95c821935fea
+pytest 1c45f151aaf01115b1258faf85c6b89f4229a08f, pytest-fixture-tools bb65ca8427f35fb81d82577daa5647274e36e261 plus the plugin.py only from #19
+ pytest_fixture_tools/plugin.py | 20 +++++++++++++++++---
+ 1 file changed, 17 insertions(+), 3 deletions(-)
+beed5992d5d03f89e9f844cbfd51ec9097f8e7587dd3ab31824133cc73fdd34f  consumer/tests/test_fixture_duplicates.py
+0d3d81717b896e6b88dae3435c7764c8bc2a759788ae7dfb77313f3bfdcd06dc  consumer/demo/19-plugin.patch
+Collecting iniconfig==2.3.0 (from -r /source/requirements.txt (line 1))
+  Downloading iniconfig-2.3.0-py3-none-any.whl (7.5 kB)
+Collecting packaging==26.0 (from -r /source/requirements.txt (line 2))
+  Downloading packaging-26.0-py3-none-any.whl (74 kB)
+Collecting pluggy==1.6.0 (from -r /source/requirements.txt (line 3))
+  Downloading pluggy-1.6.0-py3-none-any.whl (20 kB)
+Collecting pygments==2.20.0 (from -r /source/requirements.txt (line 4))
+  Downloading pygments-2.20.0-py3-none-any.whl (1.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.2/1.2 MB 6.2 MB/s  0:00:00
+Collecting pytest==9.1.1 (from -r /source/requirements.txt (line 5))
+  Downloading pytest-9.1.1-py3-none-any.whl (386 kB)
+Collecting setuptools==82.0.1 (from -r /source/requirements.txt (line 6))
+  Downloading setuptools-82.0.1-py3-none-any.whl (1.0 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.0/1.0 MB 10.4 MB/s  0:00:00
+Collecting setuptools-scm==9.2.2 (from -r /source/requirements.txt (line 7))
+  Downloading setuptools_scm-9.2.2-py3-none-any.whl (62 kB)
+Collecting wheel==0.46.3 (from -r /source/requirements.txt (line 8))
+  Downloading wheel-0.46.3-py3-none-any.whl (30 kB)
+Collecting py==1.11.0 (from -r /source/requirements.txt (line 9))
+  Downloading py-1.11.0-py2.py3-none-any.whl (98 kB)
+Collecting pydot==4.0.1 (from -r /source/requirements.txt (line 10))
+  Downloading pydot-4.0.1-py3-none-any.whl (37 kB)
+Collecting pyparsing==3.2.5 (from -r /source/requirements.txt (line 11))
+  Downloading pyparsing-3.2.5-py3-none-any.whl (113 kB)
+Saved /wheels/iniconfig-2.3.0-py3-none-any.whl
+Saved /wheels/packaging-26.0-py3-none-any.whl
+Saved /wheels/pluggy-1.6.0-py3-none-any.whl
+Saved /wheels/pygments-2.20.0-py3-none-any.whl
+Saved /wheels/pytest-9.1.1-py3-none-any.whl
+Saved /wheels/setuptools-82.0.1-py3-none-any.whl
+Saved /wheels/setuptools_scm-9.2.2-py3-none-any.whl
+Saved /wheels/wheel-0.46.3-py3-none-any.whl
+Saved /wheels/py-1.11.0-py2.py3-none-any.whl
+Saved /wheels/pydot-4.0.1-py3-none-any.whl
+Saved /wheels/pyparsing-3.2.5-py3-none-any.whl
+Successfully downloaded iniconfig packaging pluggy pygments pytest setuptools setuptools-scm wheel py pydot pyparsing
+Looking in links: /opt/commitkin/wheels, /opt/commitkin/wheels
+Processing /work/pytest
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: pytest
+  Building wheel for pytest (pyproject.toml): started
+  Building wheel for pytest (pyproject.toml): finished with status 'done'
+  Created wheel for pytest: filename=pytest-9.2.0.dev288+ga84e5039c-py3-none-any.whl size=405136 sha256=ce3c56950686122015781ea788d57498ae2b73dffc287c4fcaee1ce901abddf7
+  Stored in directory: /tmp/pip-ephem-wheel-cache-5m0om5sc/wheels/30/bf/5e/f23d047a80b95b529190abdac7741307b12c37c9d6edaf9006
+Successfully built pytest
+output/change.whl: OK
+pytest -s -o addopts= tests/test_fixture_duplicates.py::test_there_are_fixture_duplicates
+Looking in links: /opt/commitkin/wheels, /opt/commitkin/wheels
+Processing /opt/commitkin/wheels/iniconfig-2.3.0-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 1))
+Processing /opt/commitkin/wheels/packaging-26.0-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 2))
+Processing /opt/commitkin/wheels/pluggy-1.6.0-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 3))
+Processing /opt/commitkin/wheels/pygments-2.20.0-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 4))
+Processing /opt/commitkin/wheels/pytest-9.1.1-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 5))
+Processing /opt/commitkin/wheels/setuptools-82.0.1-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 6))
+Processing /opt/commitkin/wheels/setuptools_scm-9.2.2-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 7))
+Processing /opt/commitkin/wheels/wheel-0.46.3-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 8))
+Processing /opt/commitkin/wheels/py-1.11.0-py2.py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 9))
+Processing /opt/commitkin/wheels/pydot-4.0.1-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 10))
+Processing /opt/commitkin/wheels/pyparsing-3.2.5-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 11))
+Installing collected packages: setuptools, pyparsing, pygments, py, pluggy, packaging, iniconfig, wheel, setuptools-scm, pytest, pydot
+
+Successfully installed iniconfig-2.3.0 packaging-26.0 pluggy-1.6.0 py-1.11.0 pydot-4.0.1 pygments-2.20.0 pyparsing-3.2.5 pytest-9.1.1 setuptools-82.0.1 setuptools-scm-9.2.2 wheel-0.46.3
+Looking in links: /opt/commitkin/wheels, /opt/commitkin/wheels
+Processing /work/consumer
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: pytest-fixture-tools
+  Building wheel for pytest-fixture-tools (pyproject.toml): started
+  Building wheel for pytest-fixture-tools (pyproject.toml): finished with status 'done'
+  Created wheel for pytest-fixture-tools: filename=pytest_fixture_tools-1.2.1-py3-none-any.whl size=7401 sha256=8f18b0beba01409539e3b663669bf14c163bccc8f8966e54e92d4f04798bc65e
+  Stored in directory: /tmp/pip-ephem-wheel-cache-pl73820w/wheels/6f/47/d2/7dd8a3e7f840c9a8c6c0087037971d397a3c74b3318c54c947
+Successfully built pytest-fixture-tools
+Installing collected packages: pytest-fixture-tools
+Successfully installed pytest-fixture-tools-1.2.1
+Looking in links: /opt/commitkin/wheels, /opt/commitkin/wheels
+Processing /tmp/tmphlwik1bm/pytest-9.2.0.dev288+ga84e5039c-py3-none-any.whl
+Installing collected packages: pytest
+  Attempting uninstall: pytest
+    Found existing installation: pytest 9.1.1
+    Uninstalling pytest-9.1.1:
+      Successfully uninstalled pytest-9.1.1
+Successfully installed pytest-9.2.0.dev288+ga84e5039c
+No broken requirements found.
+COMMITKIN_PACKAGE {"installed": "ce3c56950686122015781ea788d57498ae2b73dffc287c4fcaee1ce901abddf7", "artifact": "ce3c56950686122015781ea788d57498ae2b73dffc287c4fcaee1ce901abddf7", "dependencies": "16f17feabe8925b2d176111e7b3a40c94c52f559cef7f96105457e54417bbeee"}
+COMMITKIN_TEST_START
+REPLAY_IMPORT outer /tmp/commitkin-venv/bin/python 3.14.2 9.2.0.dev288+ga84e5039c /tmp/commitkin-venv/lib/python3.14/site-packages/pytest/__init__.py /tmp/commitkin-venv/lib/python3.14/site-packages/_pytest/fixtures.py ce3c56950686122015781ea788d57498ae2b73dffc287c4fcaee1ce901abddf7 /work/consumer/pytest_fixture_tools/plugin.py 137649e2ce92c0075598e6243b9fe6fe13c3bf7926c560e1227b2357eb998940
+============================= test session starts ==============================
+platform linux -- Python 3.14.2, pytest-9.2.0.dev288+ga84e5039c, pluggy-1.6.0
+rootdir: /work/consumer
+configfile: tox.ini
+plugins: fixture-tools-1.2.1
+collected 1 item
+
+tests/test_fixture_duplicates.py running: /tmp/commitkin-venv/bin/python -mpytest --basetemp=/tmp/pytest-of-root/pytest-0/test_there_are_fixture_duplicates0/runpytest-0 --show-fixture-duplicates -s
+     in: /tmp/pytest-of-root/pytest-0/test_there_are_fixture_duplicates0
+REPLAY_OPTION --show-fixture-duplicates uses -qq to omit timing
+REPLAY_IMPORT duplicates /tmp/commitkin-venv/bin/python 3.14.2 9.2.0.dev288+ga84e5039c /tmp/commitkin-venv/lib/python3.14/site-packages/pytest/__init__.py /tmp/commitkin-venv/lib/python3.14/site-packages/_pytest/fixtures.py ce3c56950686122015781ea788d57498ae2b73dffc287c4fcaee1ce901abddf7 /tmp/commitkin-venv/lib/python3.14/site-packages/pytest_fixture_tools/plugin.py 137649e2ce92c0075598e6243b9fe6fe13c3bf7926c560e1227b2357eb998940
+
+------------------------------------- arg1 -------------------------------------
+sub1/conftest.py:5
+sub1/sub2/conftest.py:5
+
+.
+
+============================== 1 passed in 0.36s ===============================
+COMMITKIN_RESULTS {"passed": 1, "failures": []}

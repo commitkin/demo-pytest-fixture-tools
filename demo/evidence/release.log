@@ -1,0 +1,125 @@
+Looking in links: /opt/commitkin/wheels, /opt/commitkin/wheels
+Processing /opt/commitkin/wheels/iniconfig-2.3.0-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 1))
+Processing /opt/commitkin/wheels/packaging-26.0-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 2))
+Processing /opt/commitkin/wheels/pluggy-1.6.0-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 3))
+Processing /opt/commitkin/wheels/pygments-2.20.0-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 4))
+Processing /opt/commitkin/wheels/pytest-9.1.1-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 5))
+Processing /opt/commitkin/wheels/setuptools-82.0.1-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 6))
+Processing /opt/commitkin/wheels/setuptools_scm-9.2.2-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 7))
+Processing /opt/commitkin/wheels/wheel-0.46.3-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 8))
+Processing /opt/commitkin/wheels/py-1.11.0-py2.py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 9))
+Processing /opt/commitkin/wheels/pydot-4.0.1-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 10))
+Processing /opt/commitkin/wheels/pyparsing-3.2.5-py3-none-any.whl (from -r /tmp/commitkin-pins.txt (line 11))
+Installing collected packages: setuptools, pyparsing, pygments, py, pluggy, packaging, iniconfig, wheel, setuptools-scm, pytest, pydot
+
+Successfully installed iniconfig-2.3.0 packaging-26.0 pluggy-1.6.0 py-1.11.0 pydot-4.0.1 pygments-2.20.0 pyparsing-3.2.5 pytest-9.1.1 setuptools-82.0.1 setuptools-scm-9.2.2 wheel-0.46.3
+Looking in links: /opt/commitkin/wheels, /opt/commitkin/wheels
+Processing /work/consumer
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: pytest-fixture-tools
+  Building wheel for pytest-fixture-tools (pyproject.toml): started
+  Building wheel for pytest-fixture-tools (pyproject.toml): finished with status 'done'
+  Created wheel for pytest-fixture-tools: filename=pytest_fixture_tools-1.2.1-py3-none-any.whl size=7216 sha256=9be32dadb116fec9debf1d4b8034df2cde06ec2aa6758a434be1e70c3a72f3a9
+  Stored in directory: /tmp/pip-ephem-wheel-cache-9s55w666/wheels/6f/47/d2/7dd8a3e7f840c9a8c6c0087037971d397a3c74b3318c54c947
+Successfully built pytest-fixture-tools
+Installing collected packages: pytest-fixture-tools
+Successfully installed pytest-fixture-tools-1.2.1
+Looking in links: /opt/commitkin/wheels, /opt/commitkin/wheels
+Processing /tmp/tmpxhfuttcs/pytest-9.2.0-py3-none-any.whl
+Installing collected packages: pytest
+  Attempting uninstall: pytest
+    Found existing installation: pytest 9.1.1
+    Uninstalling pytest-9.1.1:
+      Successfully uninstalled pytest-9.1.1
+Successfully installed pytest-9.2.0
+No broken requirements found.
+COMMITKIN_PACKAGE {"installed": "07acdcf88ec174f907dc01af70bf52d49b014bbab03faeeade31c96b18c2e588", "artifact": "07acdcf88ec174f907dc01af70bf52d49b014bbab03faeeade31c96b18c2e588", "dependencies": "66eb7c2602ac21403c3b0ae91219d94f8aca7ca6bcce0701e53c1217b5449df7"}
+COMMITKIN_TEST_START
+REPLAY_IMPORT outer /tmp/commitkin-venv/bin/python 3.14.2 9.2.0 /tmp/commitkin-venv/lib/python3.14/site-packages/pytest/__init__.py /tmp/commitkin-venv/lib/python3.14/site-packages/_pytest/fixtures.py 07acdcf88ec174f907dc01af70bf52d49b014bbab03faeeade31c96b18c2e588 /work/consumer/pytest_fixture_tools/plugin.py 3b3cd35772ed5a33481953f672f47e50224597d80fd3d2c0b252bc6f7a79f27d
+============================= test session starts ==============================
+platform linux -- Python 3.14.2, pytest-9.2.0, pluggy-1.6.0
+rootdir: /work/consumer
+configfile: tox.ini
+plugins: fixture-tools-1.2.1
+collected 1 item
+
+tests/test_fixture_duplicates.py running: /tmp/commitkin-venv/bin/python -mpytest --basetemp=/tmp/pytest-of-root/pytest-0/test_there_are_fixture_duplicates0/runpytest-0 --show-fixture-duplicates -s
+     in: /tmp/pytest-of-root/pytest-0/test_there_are_fixture_duplicates0
+REPLAY_OPTION --show-fixture-duplicates uses -qq to omit timing
+REPLAY_IMPORT duplicates /tmp/commitkin-venv/bin/python 3.14.2 9.2.0 /tmp/commitkin-venv/lib/python3.14/site-packages/pytest/__init__.py /tmp/commitkin-venv/lib/python3.14/site-packages/_pytest/fixtures.py 07acdcf88ec174f907dc01af70bf52d49b014bbab03faeeade31c96b18c2e588 /tmp/commitkin-venv/lib/python3.14/site-packages/pytest_fixture_tools/plugin.py 3b3cd35772ed5a33481953f672f47e50224597d80fd3d2c0b252bc6f7a79f27d
+INTERNALERROR> Traceback (most recent call last):
+INTERNALERROR>   File "/tmp/commitkin-venv/lib/python3.14/site-packages/_pytest/main.py", line 333, in wrap_session
+INTERNALERROR>     session.exitstatus = doit(config, session) or 0
+INTERNALERROR>                          ~~~~^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "/tmp/commitkin-venv/lib/python3.14/site-packages/pytest_fixture_tools/plugin.py", line 91, in _show_fixture_duplicates_main
+INTERNALERROR>     else fm._arg2fixturedefs)
+INTERNALERROR>          ^^^^^^^^^^^^^^^^^^^
+INTERNALERROR> AttributeError: 'FixtureManager' object has no attribute '_arg2fixturedefs'. Did you mean: '_arg2node2fixturedefs'?
+
+F
+
+=================================== FAILURES ===================================
+______________________ test_there_are_fixture_duplicates _______________________
+
+testdir = <Testdir local('/tmp/pytest-of-root/pytest-0/test_there_are_fixture_duplicates0')>
+
+    def test_there_are_fixture_duplicates(testdir):
+        """Check that --show-fixture-duplicates will give us list of duplicates."""
+        sub1 = testdir.mkpydir("sub1")
+        sub2 = testdir.mkpydir("sub1/sub2")
+        sub1.join("conftest.py").write(py.code.Source("""
+            import pytest
+    
+            @pytest.fixture
+            def arg1(request):
+                pass
+        """))
+        sub2.join("conftest.py").write(py.code.Source("""
+            import pytest
+    
+            @pytest.fixture
+            def arg1(request):
+                pass
+        """))
+        sub1.join("test_in_sub1.py").write("def test_1(arg1): pass")
+        sub2.join("test_in_sub2.py").write("def test_2(arg1): pass")
+    
+        result = testdir.runpytest_subprocess('--show-fixture-duplicates', '-s')
+    
+>       result.stdout.fnmatch_lines('sub1/conftest.py:5')
+E       Failed: nomatch: 'sub1/conftest.py:5'
+E           and: 'REPLAY_OPTION --show-fixture-duplicates uses -qq to omit timing'
+E           and: 'REPLAY_IMPORT duplicates /tmp/commitkin-venv/bin/python 3.14.2 9.2.0 /tmp/commitkin-venv/lib/python3.14/site-packages/pytest/__init__.py /tmp/commitkin-venv/lib/python3.14/site-packages/_pytest/fixtures.py 07acdcf88ec174f907dc01af70bf52d49b014bbab03faeeade31c96b18c2e588 /tmp/commitkin-venv/lib/python3.14/site-packages/pytest_fixture_tools/plugin.py 3b3cd35772ed5a33481953f672f47e50224597d80fd3d2c0b252bc6f7a79f27d'
+E           and: 'INTERNALERROR> Traceback (most recent call last):'
+E           and: 'INTERNALERROR>   File "/tmp/commitkin-venv/lib/python3.14/site-packages/_pytest/main.py", line 333, in wrap_session'
+E           and: 'INTERNALERROR>     session.exitstatus = doit(config, session) or 0'
+E           and: 'INTERNALERROR>                          ~~~~^^^^^^^^^^^^^^^^^'
+E           and: 'INTERNALERROR>   File "/tmp/commitkin-venv/lib/python3.14/site-packages/pytest_fixture_tools/plugin.py", line 91, in _show_fixture_duplicates_main'
+E           and: 'INTERNALERROR>     else fm._arg2fixturedefs)'
+E           and: 'INTERNALERROR>          ^^^^^^^^^^^^^^^^^^^'
+E           and: "INTERNALERROR> AttributeError: 'FixtureManager' object has no attribute '_arg2fixturedefs'. Did you mean: '_arg2node2fixturedefs'?"
+E           and: ''
+E       remains unmatched: 'sub1/conftest.py:5'
+
+/work/consumer/tests/test_fixture_duplicates.py:55: Failed
+=========================== short test summary info ============================
+FAILED tests/test_fixture_duplicates.py::test_there_are_fixture_duplicates - Failed: nomatch: 'sub1/conftest.py:5'
+    and: 'REPLAY_OPTION --show-fixture-duplicates uses -qq to omit timing'
+    and: 'REPLAY_IMPORT duplicates /tmp/commitkin-venv/bin/python 3.14.2 9.2.0 /tmp/commitkin-venv/lib/python3.14/site-packages/pytest/__init__.py /tmp/commitkin-venv/lib/python3.14/site-packages/_pytest/fixtures.py 07acdcf88ec174f907dc01af70bf52d49b014bbab03faeeade31c96b18c2e588 /tmp/commitkin-venv/lib/python3.14/site-packages/pytest_fixture_tools/plugin.py 3b3cd35772ed5a33481953f672f47e50224597d80fd3d2c0b252bc6f7a79f27d'
+    and: 'INTERNALERROR> Traceback (most recent call last):'
+    and: 'INTERNALERROR>   File "/tmp/commitkin-venv/lib/python3.14/site-packages/_pytest/main.py", line 333, in wrap_session'
+    and: 'INTERNALERROR>     session.exitstatus = doit(config, session) or 0'
+    and: 'INTERNALERROR>                          ~~~~^^^^^^^^^^^^^^^^^'
+    and: 'INTERNALERROR>   File "/tmp/commitkin-venv/lib/python3.14/site-packages/pytest_fixture_tools/plugin.py", line 91, in _show_fixture_duplicates_main'
+    and: 'INTERNALERROR>     else fm._arg2fixturedefs)'
+    and: 'INTERNALERROR>          ^^^^^^^^^^^^^^^^^^^'
+    and: "INTERNALERROR> AttributeError: 'FixtureManager' object has no attribute '_arg2fixturedefs'. Did you mean: '_arg2node2fixturedefs'?"
+    and: ''
+remains unmatched: 'sub1/conftest.py:5'
+============================== 1 failed in 0.46s ===============================
+COMMITKIN_RESULTS {"passed": 0, "failures": ["tests/test_fixture_duplicates.py::test_there_are_fixture_duplicates call Failed: nomatch: 'sub1/conftest.py:5'\n    and: 'REPLAY_OPTION --show-fixture-duplicates uses -qq to omit timing'\n    and: 'REPLAY_IMPORT duplicates /tmp/commitkin-venv/bin/python 3.14.2 9.2.0 /tmp/commitkin-venv/lib/python3.14/site-packages/pytest/__init__.py /tmp/commitkin-venv/lib/python3.14/site-packages/_pytest/fixtures.py 07acdcf88ec174f907dc01af70bf52d49b014bbab03faeeade31c96b18c2e588 /tmp/commitkin-venv/lib/python3.14/site-packages/pytest_fixture_tools/plugin.py 3b3cd35772ed5a33481953f672f47e50224597d80fd3d2c0b252bc6f7a79f27d'\n    and: 'INTERNALERROR> Traceback (most recent call last):'\n    and: 'INTERNALERROR>   File \"/tmp/commitkin-venv/lib/python3.14/site-packages/_pytest/main.py\", line 333, in wrap_session'\n    and: 'INTERNALERROR>     session.exitstatus = doit(config, session) or 0'\n    and: 'INTERNALERROR>                          ~~~~^^^^^^^^^^^^^^^^^'\n    and: 'INTERNALERROR>   File \"/tmp/commitkin-venv/lib/python3.14/site-packages/pytest_fixture_tools/plugin.py\", line 91, in _show_fixture_duplicates_main'\n    and: 'INTERNALERROR>     else fm._arg2fixturedefs)'\n    and: 'INTERNALERROR>          ^^^^^^^^^^^^^^^^^^^'\n    and: \"INTERNALERROR> AttributeError: 'FixtureManager' object has no attribute '_arg2fixturedefs'. Did you mean: '_arg2node2fixturedefs'?\"\n    and: ''\nremains unmatched: 'sub1/conftest.py:5'"]}
